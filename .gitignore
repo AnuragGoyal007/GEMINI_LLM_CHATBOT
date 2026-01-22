@@ -1,0 +1,7 @@
+venv/
+
+.env
+get_models.py
+
+__pycache__/
+*.pyc
